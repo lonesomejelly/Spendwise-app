@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1768924832054,
+    "amount": 750,
+    "category": "Food",
+    "description": "Lunch with Null Pointers",
+    "date": "2026-01-20"
+  },
+  {
+    "id": 1768924868912,
+    "amount": 25,
+    "category": "Food",
+    "description": "Hatsun Strawberry Yoghurt",
+    "date": "2026-01-19"
+  },
+  {
+    "id": 1768925372622,
+    "amount": 5000,
+    "category": "Travel",
+    "description": "",
+    "date": "2026-01-19"
+  },
+  {
+    "id": 1768925482255,
+    "amount": 25000,
+    "category": "Rent",
+    "description": "House rent",
+    "date": "2026-01-18"
+  }
+]
